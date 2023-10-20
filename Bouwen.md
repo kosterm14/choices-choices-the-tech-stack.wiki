@@ -16,7 +16,7 @@ export default {
   }
 ```
 
-Ik maak in bovenstaande code een pet voorwerp aan met een inputveld genaamd "Naam" dit is een string veld waarin je de naam van de pet invult. De code boven de velden (boven de fields array) geeft informatie mee over de pet. `name: 'pet'` geeft aan dat de JSON `"_type": "pet" toegevoegd krijgt als je een nieuwe pet maakt. `type: 'document'` geeft aan dat het mogelijk moet zijn meerdere pets aan te maken.
+Ik maak in bovenstaande code een pet voorwerp aan met een inputveld genaamd "Naam" dit is een string veld waarin je de naam van de pet invult. De code boven de velden (boven de fields array) geeft informatie mee over de pet. `name: 'pet'` geeft aan dat de JSON `"_type": "pet"` toegevoegd krijgt als je een nieuwe pet maakt. `type: 'document'` geeft aan dat het mogelijk moet zijn meerdere pets aan te maken.
 
 ```json
 {
