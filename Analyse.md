@@ -41,7 +41,7 @@ Na me wat meer te verdiepen in de Frameworks kwam ik erachter dat Wordpress PHP 
 <img src= "https://github.com/kosterm14/choices-choices-the-tech-stack/assets/61830362/97842451-8f4b-4c10-9151-41b28e39ac65" width= 40%>
 
 ## Keuze
-Ik heb dus ervoor gekozen een tech-stack te gebruiken van Next.js en Sanity. Ik kwam met dit idee naar Cyd voor advies en ze gaf toen aan dat React overkill zou zijn voor dit project. Ook heeft het een grote learning curve en ze gaf toen aan dat ik beter een Vue-based CMS kan kiezen omdat ik dit dichter bij Svelte is (dit gebruikte we vorige sprint). Ze stelde Nuxt en Vuepress voor.
+Ik heb dus ervoor gekozen een tech-stack te gebruiken van Next.js en Sanity. Ik kwam met dit idee naar Cyd voor advies en ze gaf toen aan dat React overkill zou zijn voor dit project. Ook heeft het een grote learning curve en ze gaf toen aan dat ik beter een Vue-based CMS kan kiezen omdat ik dit dichter bij Svelte is (dit gebruikte we vorige sprint). Ze stelde [Nuxt](https://jamstack.org/generators/nuxt/) en [Vuepress](https://jamstack.org/generators/vuepress/) voor.
 
 Ik kwam erachter dat Vuepress statische websites genereert en Nuxt wel de optie heeft voor dynamiche websites en koos er toen voor Nuxt te gebruiken als CMS
 
