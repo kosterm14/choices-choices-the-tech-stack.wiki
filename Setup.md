@@ -12,7 +12,7 @@ npm -y create sanity@latest
 ```
 
 ## [Nuxt](https://www.sanity.io/docs/connect-your-content-to-nuxt3#f17f81ffb6f2)
-Nadat ik een de Sanity boilerplate code had geinstalleerd begon ik met het toevoegen van Nuxt. Nuxt.js heeft een server nodig, ik heb dit gedaan door [een project](https://github.com/sanity-io/get-started-sanity-nuxt3), vooraf opgesteld door Sanity, lokaal te clonen vanuit GitHub. Dit project bevat een [CodeSandbox](https://codesandbox.io/) en deze wordt gebruikt als server.
+Nadat ik een de Sanity boilerplate code had geinstalleerd begon ik met het toevoegen van Nuxt. Nuxt.js heeft een server nodig, ik heb dit gedaan door [een project](https://github.com/sanity-io/get-started-sanity-nuxt3), vooraf opgesteld door Sanity, lokaal te clonen vanuit GitHub. Dit project bevat een [CodeSandbox](https://codesandbox.io/) en deze wordt gebruikt als server. Ook bevat dit project al Nuxt dus het lokaal clonen van dit project voegt ook Nuxt toe aan mijn project.
 
 <img src= "https://github.com/kosterm14/choices-choices-the-tech-stack/assets/61830362/f27a7591-087f-4e81-a675-0be574a7ae43" width= 35%>
 
