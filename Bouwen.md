@@ -69,3 +69,5 @@ De JSON display je op de index.vue. Hiervoor gebruik ik de bovenstaande tutorial
 
 ## Resultaat
 <img src= "https://github.com/kosterm14/choices-choices-the-tech-stack/assets/61830362/63bec6b5-3fb3-4863-b114-24604b696831" width= 50%>
+
+Op deze manier kan ik alle data inladen die ik wil als ik deze in Sanity zet. Zo kan ik mijn website bouwen.
